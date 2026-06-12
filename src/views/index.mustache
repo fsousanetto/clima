@@ -1,0 +1,69 @@
+{{> partials/header}}
+    <div class="container">
+        
+        <section id="search">
+            <div class="search-box">
+                <div class="location-box">
+                    <img src="/assets/images/map-pin.svg" alt="">
+                    {{#weather}}
+                        <h4>{{city}}, {{country}}</h4>
+                    {{/weather}}
+                </div>
+                <form action="/" method="get">
+                    <input type="text" id="city_name" class="icon-rtl" name="city_name" placeholder="Digite o nome da cidade">
+                    <button type="submit">Buscar</button>
+                </form>
+            </div>
+        </section>
+
+        {{#weather}}
+        <div class="main-container">
+            <div id="weather">
+                <small>Tempo hoje</small>
+                <h3>{{forecastWeek.0.toDay}} {{timestamp}}</h3>
+                <div id="temp">
+                    <img id="temp_img" src="https://openweathermap.org/img/wn/{{tempIcon}}@2x.png" alt="Weather Icon">
+                    {{temp}} <sup>°C</sup>
+                </div>
+                <div id="temp_description">{{description}}</div>
+            </div>
+
+            <div id="infos">
+                <div class="temp_value" id="temp_max">
+                    <img src="/assets/images/hot.svg" alt="">
+                    <p>{{forecast.tempMax}} <sup>°C</sup></p>
+                </div>
+                <div class="temp_value" id="humidity">
+                    <img src="/assets/images/raindrops.svg" alt="Gotas de água representando a umidade relativa do ar">
+                    <p>{{humidity}}%</p>
+                </div>
+                <div class="temp_value" id="temp_min">
+                    <img src="/assets/images/cold.svg" alt="">
+                    <p>{{forecast.tempMin}} <sup>°C</sup></p>
+                </div>
+                <div class="temp_value" id="wind">
+                    <img src="/assets/images/wind.svg" alt="">{{windSpeed}} k/m
+                </div>
+                <div class="temp_value" id="aqi-level">
+                    <p class="aqi-description">Qualidade do Ar</p>
+                    <img src="/assets/images/tree.svg" alt="" >
+                    <p class="aqi-level">{{level}}</p>
+                    <!--<p class="aqi-value">{{aqi}}</p> -->
+                </div>
+                <div class="temp_value" id="visibility">
+                    <p class="description">Visibilidade</p>
+                    <img src="/assets/images/wind.svg" alt="">
+                    <p>{{visibility}} km</p>
+                </div>
+            </div>
+        </div>
+        {{/weather}}
+
+        {{#alert}}
+            <div id="alert">{{alert}}</div>
+        {{/alert}}
+
+    </div>
+
+{{> partials/weekDays}}
+{{> partials/footer}}

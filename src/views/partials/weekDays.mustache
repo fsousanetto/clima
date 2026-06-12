@@ -1,0 +1,16 @@
+<div class="container-weekly">
+    <div id="weekly-forecast">
+        {{#forecastWeek}}
+            <div class="day-card">
+                <h3>{{day}}</h3>
+                <img src="https://openweathermap.org/img/wn/{{icon}}@2x.png" alt="{{description}}">
+                <div class="description">{{description}}</div>
+                <div class="temp-range">
+                    <div class="temp_value" id="temp_max"> <img src="/assets/images/hot.svg" alt="">{{tempMax}} <sup>°C</sup></div>
+                    <div class="temp_value" id="temp_min"> <img src="/assets/images/cold.svg" alt="">{{tempMin}} <sup>°C</sup></div>
+                </div>
+            </div>
+        {{/forecastWeek}}
+    </div>
+</div>
+

@@ -1,0 +1,53 @@
+# Dependências Node.js
+/node_modules
+/.pnp
+.pnp.js
+
+# Diretórios de construção
+/dist
+/build
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+*.log.*
+
+# Arquivos de sistema e IDEs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.vscode/*
+*.sublime-project
+*.sublime-workspace
+
+# Cache do npm
+npm-debug.log
+yarn-debug.log
+pnpm-debug.log
+
+# Cache do parcel-bundler
+.cache
+
+# Outros arquivos temporários
+*.tmp
+*.temp
+*.swp
+
+# Diretório estático de produção
+/public/uploads/
+
+# Ignorar arquivos de teste e cobertura de código
+/coverage
+*.lcov
+*.lcov.*
+
+# Ignorar arquivos de configuração de ambiente
+.env
+.env.development
+.env.test
+.env.production
